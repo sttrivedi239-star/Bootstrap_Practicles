@@ -1,0 +1,391 @@
+=====================================19/08/2026=================================================================================
+		BOOTSTRAP
+				
+	=>what is framework?
+	=>what is bootstrap?
+	framework=html+css+js
+			
+	=>framework?
+bootstrap is the popular html , css , and javascript faremework for deveoping respancive and mobile froendlu website 
+==>> BOOTSTRAP is a collection of classes.
+deveoped by mark otto and Jacob thorton in  name twitter blueprint,
+rename in 2011 bootstrap.
+basic layout of container classes.
+note:-jab kisi element per bootstrap apply ho raha hai to inline style ke thorw koi chnage kar sakte hai 
+
+
+
+============================================================
+classes name:-
+1- class ="conatiner"
+2- class="container-fluid"
+Row: BOOTSTRAP rows devided into 12 columns.
+
+device for Bootstrap:
+1-class="col-xl-12" (Extra large device).
+2. class="col-lg-12"(use for large device).
+3-class="col-md-12" (use for medium device).
+4-class="col-sm-12" (use for small device).
+
+note:-row ke ander row nahi hoga but row ke under columns ke under row le sakte but condition ye hai ki 3 ya 3 se jada colum hona chaiye.
+
+basic structure of conatiner class.
+<html>
+<head>
+<link href="link library" rel="styleSheet">
+</head>
+<body>
+<div class="container">
+<div class="row">
+.
+.
+.write css codes
+.
+.</div>
+</div>
+</body>
+</html>
+
+=====================20/08/2026==========================================
+BOOTSTRAP table classes:
+
+1-class="table"
+2- class="table-striped"
+3- class="table-bordered"
+4- class= "table-hover"
+--------------------------------
+Bootstrap image classes:
+1- class=img img-rounded"
+2- class="img img-responsive"
+3- class="img img-thumbnail"
+4-class="img img-fluid"
+5- class="img img-circle"
+
+==========================================21/08/2026==================================
+Hover effect property:
+1. class="hvr-pop"
+2- class="hvr-pulse"
+3. class="hvr-buzz"
+4. class="hvr-float"
+
+bootstrap icon classe:
+1- class="fa fa-facebook"
+2- class="fa fa-user"
+3- class="fa fa-instagram"
+4- class="fa fa-youtube" etc..
+---------------------------
+1- class="glyphicon glyphicon-eye"
+2- class="glyphicon glyphicon-phone"
+3- class="glyphicon glyphicon-trash"
+
+Icofont Icon classes:
+1. class="icofont-user"
+2. class="icofont-phone"
+3. class="icofont-trash"
+4. class="icofont-instagram"
+5. class="icofont-facebook"
+6. class="icofont-pluse"
+
+=====================================================24/08/2026=========================================
+
+task 24 working
+
+================================================25/08/2026===============================================
+
+=============================================01/09/2026==============================================
+1-slider
+2-slider builet
+
+-------------------
+form bootstrap classes:
+1- class="form-control"
+
+button control:
+1. class="btn btn-success"
+2. class="btn btn-danger"
+3. class="btn btn-info"
+4- class="btn btn-warning"
+5- class="btn btn-default"
+
+===================================================02/09/2026===========================================
+jab html5 use karte hai tab conatiner/conatiner-fluid ke under conatiner ya conatiner-fluid call karna compulsary hai
+
+navbar 
+navbar menu
+navbar menu ke under menu
+
+navbarExample2.html==v.important
+icon lana form me
+=================================================03/09/2026===========================================
+allwebsiteDesign.html
+
+================================================04/09/2026============================================
+
+===========================================================07/09/2026=================================
+advance.html
+
+	slide Animation Effect:
+	-----------------------------
+	1. data-aos="slide-left"
+	2. data-aos="slide-right"
+	3. data-aos="slide-up"
+	4. data-aos="slide-down"
+	
+	----------------------------
+	zoom effect:
+	1. data-aos="zoom-in"
+	2. data-aos="zoom-out"
+
+==========================================================08/09/2026============================================
+scrollingExamples.html
+=============================================================09/09/2026========================================
+note= javascript me id banae ke liye data-target="#name" ka use karte hai.
+
+modelExamplesPopOpenav.html 
+adnvncepluAllMIxWebsiteDesign.html
+=========================================================10/10/2026============================================
+navbar me bootsrap advance ke throw menu design karna 
+navarMenuAdvance.html
+  <!--fixed-top =for fixed top menu-->
+  
+=================================================15/09/2026=================================================
+ testimonials examples
+advanceExamples4.html
+==================================================16/09/2026==================================================
+apply counter
+counter2.html
+====================================18/09/2026============================================================
+	Fade Effect:
+	------------------
+	1-  data-aos="fade-left"
+	2- data-aos="fade-right"
+	3- data-aos="fade-up"
+	4- data-aos="fade-down"
+	
+	Delay time set:-
+	-----------------------------
+	1-  data-aos-delay="....."
+	
+	Flip Effect:-
+	1- data-aos="flip-left"
+	2- data-aos="flip-right"
+	3- data-aos="flip-up"
+	4- data-aos="flip-down"
+ advance7.html
+ 
+ ========================================================21/09/2026===================================
+ textbigandsmall.html
+ overExamples.html
+ ===========================================28/09/2026===============================================
+ advance6.html
+ 
+ ==================================
+ 1-Bootstrap Forms with Icons (Input Groups)
+ 
+ 2--Main Topic: Bootstrap Tables (Table Styling)
+- .table
+- .table-bordered
+- .table-hover
+- Contextual Classes: .btn-info, .btn-default, .btn-success
+
+3--Main Topic: Bootstrap Image Carousel (Slider)
+- Bootstrap Carousel
+- Carousel Indicators
+- Carousel Inner & Items
+- Previous / Next Controls
+- Glyphicons (Left & Right Arrows)
+- jQuery & Bootstrap JavaScript Integration
+
+4--Main Topic: Bootstrap Navigation Bar (Navbar)
+- Navbar Styling (navbar-default)
+- Responsive Navbar
+- Collapsible Navbar (Toggle Button)
+- Navigation Links
+- Right-Aligned Navbar (navbar-right)
+- Dropdown Menu
+- Glyphicons / Caret Icon
+- CSS Styling & Background Image
+- jQuery & Bootstrap JavaScript Integration
+
+5--Main Topic: Bootstrap Modal with Inquiry Form
+- Bootstrap Modal
+- Modal Dialog & Modal Content
+- Modal Body & Modal Footer
+- Bootstrap Forms (form-control)
+- Bootstrap Buttons (btn-success, btn-danger)
+- Modal Close / Dismiss Functionality
+- CSS Styling & Background Image
+
+6--Main Topic: Bootstrap Image Styling
+- Responsive Images (img-responsive)
+- Rounded Images (img-rounded)
+- Circular Images (img-circle)
+- Thumbnail Images (img-thumbnail)
+- Bootstrap Grid System (container-fluid, row, col-sm-3)
+
+7--Main Topic: Bootstrap Glyphicons & Font Awesome Icons
+- Bootstrap Glyphicons
+- Font Awesome Icon Library
+- Icons: Trash, User, Phone, Edit
+- Inline CSS Styling (Color & Font Size)
+- External CSS / CDN Integration
+
+8--Main Topic: IcoFont Icon Library
+- IcoFont Integration
+- Social Media Icons (Instagram, Facebook, YouTube)
+- User, Phone, Trash, Email & Edit Icons
+- Inline CSS Styling (Color & Font Size)
+
+9--Main Topic: CSS Hover Effects on Bootstrap Images
+- Hover.css Library Integration
+- Image Hover Effects (hvr-pop, hvr-pulse, hvr-buzz, hvr-float)
+- Bootstrap Image Styling (img-thumbnail, img-responsive, img-circle, img-rounded)
+- Bootstrap Grid System (container-fluid, row, col-sm-3)
+
+10--Main Topic: Bootstrap Registration Form with Icons (Input Groups)
+- Bootstrap Grid System
+- Registration Form Layout
+- Input Groups with Icons
+- Bootstrap Glyphicons (glyphicon-user, glyphicon-search)
+- Form Controls (form-control)
+- CSS Styling (Background, Border, Height)
+
+11--Main Topic: Responsive Website Design – Online Study Portal Project
+- Bootstrap Grid System and Layout
+- Website Header (Logo & Title)
+- Menu Section
+- Image Slider / Banner Section
+- About Project Section
+- Content Boxes with Hover Effects (hvr-pop, hvr-float)
+- External CSS Integration
+- HTML, CSS & Bootstrap Introduction Cards
+- Marquee Text Animation
+- Image and Text Layout
+- Profile / Introduction Section
+- Google Maps Integration using <iframe>
+- Multi-Column Website Layout
+
+12--Main Topic: Bootstrap Form Design with Background Image
+- Bootstrap Grid System (container-fluid, row, col-sm-4)
+- Form Controls (form-control)
+- Submit and Reset Buttons
+- Bootstrap Button Styling (btn-success, btn-danger)
+- CSS Background Image
+- Border and Spacing Styling
+
+13--Main Topic: Vertical Text Styling with CSS and IcoFont Icons
+- CSS writing-mode: vertical-rl
+- CSS text-orientation
+- CSS letter-spacing
+- CSS float: right
+- Background Color and Width Styling
+- IcoFont User Icon Integration
+
+14--Main Topic: Bootstrap Image Carousel with Animation Effects
+
+- Bootstrap Image Carousel / Slider
+- Automatic Slide Rotation (`data-ride="carousel"`)
+- Carousel Inner & Items
+- AOS (Animate On Scroll) Library
+- Owl Carousel Library Integration
+- Waypoints & CounterUp Libraries
+- External CSS and JavaScript Integration
+
+15--Main Topic: AOS (Animate On Scroll) Effects with Bootstrap
+- AOS Animation Effects (slide-left, slide-right, slide-up, slide-down)
+- Zoom Effects (zoom-in, zoom-out)
+- Bootstrap Grid System
+- Background Image Styling
+- Image Gallery with Animations
+- Bootstrap Form Design with Animated Input Fields
+- Bootstrap Buttons and Form Controls
+- External CSS and JavaScript Library Integration
+
+16--Main Topic: CSS Image Overlay Hover Effect
+- CSS Positioning (relative, absolute)
+- Image Styling
+- Hover Effects (:hover)
+- Overlay Animation using transition
+- Overlay Height Animation
+- Text Alignment and Styling
+- Transparent Background using RGBA Colors
+
+17--Main Topic: AOS Animation Effects – Fade and Flip Effects
+- Fade Effects (fade-left, fade-right, fade-up, fade-down)
+- Flip Effects (flip-left, flip-right, flip-up, flip-down)
+- Zoom Effect (zoom-in)
+- Animation Delay (data-aos-delay)
+- Bootstrap Grid System (container-fluid, row, col-sm-*)
+- Image and Text Layout
+- AOS Library Integration with JavaScript and CSS
+
+18--Main Topic: Testimonials Carousel using Owl Carousel and AOS Animations
+- Testimonials Section Design
+- Owl Carousel Slider (owl-carousel, testimonials-carousel)
+- Testimonial Cards (testimonial-wrap, testimonial-item)
+- Profile Image and Text Layout
+- AOS Animation Effects (zoom-in, slide-left)
+- Bootstrap Grid System and Containers
+- External CSS and JavaScript Library Integration
+
+19--Main Topic: Animated Counter Section using CounterUp and AOS
+- CounterUp Animation (data-toggle="counter-up")
+- Animated Statistics / Number Counters
+- AOS Animation Effects (slide-left, slide-right)
+- Bootstrap Grid System (container-fluid, row, col-sm-3)
+- Text Alignment (text-center)
+- Background Image Styling
+- jQuery, Waypoints & CounterUp Library Integration
+
+20--v.important------Main Topic: Website Navigation Bar with Dropdown Menus using Bootstrap
+- Fixed Top Navigation Bar (fixed-top)
+- Website Logo and Branding (Mecatredz)
+- Bootstrap Flexbox Layout (d-flex, mr-auto)
+- Responsive Navigation Menu (d-none, d-lg-block)
+- Dropdown Menus (drop-down)
+- Nested Submenus
+- Navigation Links (Home, About, Contact, Services, Feedback, Inquiry)
+- Background Image Styling using CSS
+- External CSS and JavaScript File Integration
+- jQuery, Owl Carousel, AOS, CounterUp & Waypoints Library Integration
+
+21---Main Topic: CSS Overflow and Image Layout Design
+- CSS Overflow Property (overflow)
+- Banner Section Design
+- Content Box Styling
+- Image Box Styling
+- HTML Image Element (<img>)
+- Image Height and Sizing
+- Text and Image Alignment using CSS
+- CSS Layout and Positioning
+
+22--Main Topic: CSS Overflow and Scrollable Content Box
+- CSS Overflow Property (overflow)
+- Vertical Scrolling (overflow-y: scroll)
+- Fixed Height and Width (height, width)
+- CSS Border Styling (border)
+- Text Alignment (text-align: justify)
+- Scrollable Content Container
+- HTML Paragraph Element (<p>)
+
+23--Main Topic: Responsive Typography using CSS Viewport Units (vw)
+
+- CSS Viewport Width Unit (`vw`)
+- Responsive Font Sizing (`font-size`)
+- Heading Styling (`h1`)
+- Paragraph Styling (`p`)
+- Viewport-Based Text Scaling
+- Responsive Web Design
+- Internal CSS using the `<style>` Tag
+
+23--Main Topic: Vertical Text Styling and Icons using CSS and IcoFont
+- CSS Writing Mode (writing-mode: vertical-rl)
+- Text Orientation (text-orientation)
+- Letter Spacing (letter-spacing)
+- Background Color Styling (background)
+- Element Width and Float Property (width, float)
+- Inline CSS Styling
+- IcoFont Icon Library Integration
+- User Icon (icofont-user)
+- Text and Icon Color and Size Styling
+
